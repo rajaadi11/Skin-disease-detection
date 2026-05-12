@@ -243,12 +243,15 @@ This project is developed for educational and research purposes only. It is not 
 
 Aditya Raj  
 Final Year B.Tech (ECE)
-
+NIET , Greater Noida
+2026
 ---
 
 # 📄 License
 
-This project is licensed under the MIT License.
+## 📄 License
+
+© 2026 Aditya Raj. All rights reserved.
 
 ---
 
