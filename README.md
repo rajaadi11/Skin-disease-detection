@@ -78,14 +78,6 @@ Skin-Disease-Detection/
 ├── model/
 │   └── skin_disease_model.h5
 │
-├── static/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│
-├── templates/
-│   └── index.html
-│
 ├── app.py
 ├── train_model.py
 ├── predict.py
