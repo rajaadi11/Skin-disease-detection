@@ -1,8 +1,8 @@
-# Skin Disease Detection System
+# 🩺 Skin Disease Detection System
 
 An AI-powered web application for detecting and classifying various skin diseases using Deep Learning and Computer Vision techniques. This project uses Convolutional Neural Networks (CNN) with transfer learning based on the MobileNetV2 architecture to analyze dermatological images and predict possible skin diseases with confidence scores.
 
-The project is designed to assist users and healthcare professionals by providing fast preliminary diagnosis through an easy-to-use web interface.
+The project is designed to assist users and healthcare professionals by providing fast preliminary diagnosis through an easy-to-use Streamlit web interface.
 
 ---
 
@@ -13,10 +13,10 @@ The project is designed to assist users and healthcare professionals by providin
 - Image preprocessing and augmentation
 - Transfer Learning using MobileNetV2
 - Real-time prediction system
-- User-friendly web interface
+- User-friendly Streamlit interface
 - Confidence score visualization
-- Responsive frontend design
 - Fast and lightweight model
+- Responsive and interactive UI
 
 ---
 
@@ -37,20 +37,17 @@ The model can classify multiple skin diseases such as:
 - Allergic Reactions
 - Normal Skin
 
-(Classes may vary depending on dataset used.)
+> Disease classes may vary depending on the dataset used for training.
 
 ---
 
 # 🛠️ Technologies Used
 
 ## Frontend
-- HTML5
-- CSS3
-- JavaScript
+- Streamlit
 
 ## Backend
 - Python
-- Streamlit / Flask
 
 ## Deep Learning
 - TensorFlow
@@ -95,11 +92,15 @@ Skin-Disease-Detection/
 git clone https://github.com/your-username/skin-disease-detection.git
 ```
 
+---
+
 ## Step 2: Navigate to Project Folder
 
 ```bash
 cd skin-disease-detection
 ```
+
+---
 
 ## Step 3: Create Virtual Environment
 
@@ -110,7 +111,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-### Linux/Mac
+### Linux / Mac
 
 ```bash
 python3 -m venv venv
@@ -119,7 +120,7 @@ source venv/bin/activate
 
 ---
 
-# 📦 Install Dependencies
+# 📦 Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
@@ -129,17 +130,11 @@ pip install -r requirements.txt
 
 # ▶️ Run the Application
 
-## For Streamlit
-
 ```bash
 streamlit run app.py
 ```
 
-## For Flask
-
-```bash
-python app.py
-```
+After running the command, open the local URL displayed in the terminal.
 
 ---
 
@@ -149,27 +144,28 @@ The project uses:
 
 - Convolutional Neural Network (CNN)
 - Transfer Learning
-- MobileNetV2 pretrained model
+- MobileNetV2 Pretrained Model
 
-The model performs:
+### Workflow
 
-1. Image preprocessing
-2. Feature extraction
-3. Classification
-4. Prediction generation
+1. Image Upload
+2. Image Preprocessing
+3. Feature Extraction
+4. Disease Classification
+5. Prediction Display
 
 ---
 
 # 🖼️ Image Preprocessing
 
-The uploaded skin image undergoes:
+The uploaded skin image undergoes several preprocessing steps:
 
-- Resizing
+- Image Resizing
 - Normalization
-- Data augmentation
-- Noise reduction
+- Data Augmentation
+- Noise Reduction
 
-This improves model performance and accuracy.
+These techniques help improve model accuracy and performance.
 
 ---
 
@@ -179,37 +175,40 @@ This improves model performance and accuracy.
 |---|---|
 | Training Accuracy | 85% – 92% |
 | Validation Accuracy | 80% – 88% |
-| Loss Optimization | Adam Optimizer |
+| Optimizer | Adam |
+| Architecture | MobileNetV2 |
 
-Performance may vary depending on dataset size and training configuration.
+> Accuracy may vary depending on dataset quality and training configuration.
 
 ---
 
 # 🚀 Future Enhancements
 
-- Mobile application integration
-- Cloud deployment
-- Real-time camera detection
-- Doctor consultation system
-- Medical report generation
-- Disease severity analysis
-- AI chatbot support
+- Mobile Application Integration
+- Cloud Deployment
+- Real-Time Camera Detection
+- Doctor Consultation Support
+- Medical Report Generation
+- Disease Severity Analysis
+- AI Chatbot Integration
 
 ---
 
 # 🎯 Objectives of the Project
 
-- To develop a deep learning-based model for skin disease classification
+- To develop a deep learning-based skin disease classification system
 - To implement transfer learning using MobileNetV2
-- To achieve high accuracy in multi-class classification
-- To design a user-friendly interface for real-time prediction
+- To achieve high accuracy in multi-class prediction
+- To create a user-friendly real-time prediction interface
 - To assist in early detection of skin diseases
 
 ---
 
 # 💡 Motivation
 
-The motivation behind this project is to provide accessible and affordable healthcare support using Artificial Intelligence. Many people do not have easy access to dermatologists, especially in rural regions. This system can help users get preliminary analysis quickly and efficiently.
+Skin diseases are among the most common health issues worldwide. Many people do not have easy access to dermatologists, especially in rural or underdeveloped regions.
+
+This project aims to provide an AI-powered preliminary diagnostic system that can help users identify possible skin diseases quickly and efficiently.
 
 ---
 
@@ -217,46 +216,45 @@ The motivation behind this project is to provide accessible and affordable healt
 
 1. User uploads a skin image
 2. Image is preprocessed
-3. Deep learning model analyzes the image
-4. Disease is predicted
+3. CNN model analyzes the image
+4. Disease prediction is generated
 5. Confidence score is displayed
 
 ---
 
 # 📈 Applications
 
-- Healthcare assistance
-- Dermatology support systems
-- Medical research
-- Telemedicine platforms
-- AI-based diagnostic tools
+- Healthcare Assistance
+- Dermatology Support Systems
+- Medical Research
+- Telemedicine Platforms
+- AI-based Diagnostic Systems
 
 ---
 
 # 🔒 Disclaimer
 
-This project is developed for educational and research purposes only. It is not intended to replace professional medical diagnosis or treatment.
+This project is developed for educational and research purposes only. It should not be considered a replacement for professional medical advice or diagnosis.
 
 ---
 
 # 👨‍💻 Author
 
-Aditya Raj  
-Final Year B.Tech (ECE)
-NIET , Greater Noida
+**Aditya Raj**  
+Final Year B.Tech (ECE)  
+NIET, Greater Noida  
 2026
+
 ---
 
 # 📄 License
 
-## 📄 License
-
-© 2026 Aditya Raj. All rights reserved.
+© 2026 Aditya Raj. All Rights Reserved.
 
 ---
 
 # ⭐ Conclusion
 
-This project demonstrates the power of Artificial Intelligence and Deep Learning in healthcare applications. By using CNN and MobileNetV2, the system can accurately classify multiple skin diseases and provide fast preliminary diagnosis through image analysis.
+This project demonstrates the potential of Artificial Intelligence and Deep Learning in healthcare applications. By leveraging CNN and MobileNetV2, the system can classify multiple skin diseases efficiently and provide quick preliminary diagnosis through image analysis.
 
-The proposed solution is efficient, scalable, and can be further enhanced for real-world medical applications.
+The proposed solution is scalable, efficient, and can be extended further for real-world healthcare applications.
